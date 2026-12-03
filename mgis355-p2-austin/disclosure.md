@@ -1,6 +1,6 @@
 # Disclosure note
 
-**Agent used:** Claude (Anthropic), throughout the project.
+**Agent used:** Claude (Anthropic) Opus 5.5, throughout the project.
 
 ## What the agent did
 - Profiled the raw file and found most of the data problems described in data.md.
