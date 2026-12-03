@@ -13,7 +13,7 @@ A random-forest model and Streamlit app that suggest a list price for a new or r
 | `model.joblib` | The trained model the app loads. |
 | `data/laptops_clean.csv` | Cleaned laptop listings (2,058 rows). The cleaning is described in `data.md`. |
 | `model_card.md` · `data.md` · `verification.md` · `disclosure.md` | Model card, data note, verification log, disclosure note. |
-| `requirements.txt` | Package versions (Python 3.12). |
+| `requirements.txt` | Package versions (Python 3.14). |
 
 ## Run locally
 ```
