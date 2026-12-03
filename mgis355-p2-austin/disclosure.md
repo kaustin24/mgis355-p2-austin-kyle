@@ -3,18 +3,19 @@
 **Agent used:** Claude (Anthropic), throughout the project.
 
 ## What the agent did
-- Searched for candidate datasets. I rejected several (power outages, energy churn, interconnection queues) before choosing the laptop price data.
 - Profiled the raw file and found most of the data problems described in data.md.
-- Wrote the cleaning code and drafted the checkpoint proposal.
-- Wrote the code in `model.ipynb` and `app.py` from my decisions, in the style of our class labs and the Streamlit demo.
+- Wrote the cleaning code and helped draft the checkpoint proposal.
+- Wrote the code in `model.ipynb` and `app.py` from my decisions.
 - Drafted `data.md`, `model_card.md`, `verification.md`, `README.md` and this note.
 - Set up `requirements.txt` with pinned versions and tested that the notebook and app run on a clean install.
 
 ## What I did
+- Searched for a topic that would allow for strong analysis, while at the same time not being overcomplicated. I originally spent a lot of time trying to focus on electrcity data supporting datacenters.
 - Chose the topic, the dataset and the business decision: a pricing analyst setting list prices.
 - Made the modeling decisions: keep GPU and treat blanks as integrated graphics; drop rows with a blank storage type; exclude `Laptop` as an ID; keep `Model` out after the leakage check; choose MAE and the random forest, because my goal is accuracy on most laptops rather than on rare expensive ones.
 - Ran every notebook and the app myself, checked the outputs against the expected numbers, and reviewed the app tab by tab.
 - Edited the proposal and these documents into my own words.
+- verified that the agent wrote code that was similar to what we walked through in lecture.
 
 ## Where I overrode the agent
 - **Split:** it proposed an 80/20 split with `random_state=355`. I changed it to 70/30 with `random_state=42`, matching how we split data in class.
