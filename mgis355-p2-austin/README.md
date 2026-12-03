@@ -23,3 +23,4 @@ streamlit run app.py
 ```
 
 Kyle Austin · MGIS 355 · Fall 2026
+Streamlit Dashboard link: https://austin-kyle-laptop-price.streamlit.app/
