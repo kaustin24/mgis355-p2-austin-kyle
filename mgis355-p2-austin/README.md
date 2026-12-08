@@ -4,6 +4,7 @@ A random-forest model and Streamlit app that suggest a list price for a new or r
 
 - **App:** https://austin-kyle-laptop-price.streamlit.app/
 - **Video:** https://github.com/user-attachments/assets/ee9a37a7-45c0-418b-a280-6b65e95ea2d9
+- **Repo:** https://github.com/kaustin24/mgis355-p2-austin-kyle
 
 
 
