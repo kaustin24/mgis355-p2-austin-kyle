@@ -3,7 +3,11 @@
 A random-forest model and Streamlit app that suggest a list price for a new or refurbished laptop from its specs, for a pricing analyst at an IT reseller.
 
 - **App:** https://austin-kyle-laptop-price.streamlit.app/
-- **Video:** _paste the video link here_
+- **Video:** https://github.com/user-attachments/assets/ee9a37a7-45c0-418b-a280-6b65e95ea2d9
+
+
+
+
 
 ## Files
 | File | What it is |
